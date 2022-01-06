@@ -30,7 +30,7 @@ The billfolds are packaged using a seven core billfold processing unit, two (2) 
 >3. The Liner:
  Accredited brand or label. Identifies highest rated Semicom categories.
 >4. The Preparation:
- Position portfolio, cap table platform developer kit (Beamplan, Billfold Technologies)
+ Position portfolio, cap table platform developer kit (Beamplan, Billfold Technologies personal business machines [PBM])
 >5. The Architecture:
  Layout algorithm family or sub-governing indicator class
 >6. The Terminator:
