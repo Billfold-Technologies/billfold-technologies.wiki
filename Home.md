@@ -8,7 +8,12 @@ _**Personal Business Machines (Version: v2)**_
 # Intro
 Billfold Technologies builds high fidelity/high performance billfolds and accessories for day trading and digital asset management. Using NVIDIA raytracing and built-in  Beamology Trade Engine, the billfolds can import and export Billfold Technology Marketplace platforms and smart content to optimize overall speed and virtualization. 
 
-Billfolds are produced using a make and model approach, the makes (operators) benefit developer community platforms and model (themes) benefit client community platforms. Operators may sublicense contractors (dealers) to showcase and exhibit product lines and services to qualified and accredited clients. Dealers may co-brand models with custom data plans and accessories; allowing near real time streaming data for users.
+Billfolds are produced using a make and model approach, the makes (operators) benefit developer community platforms and model (themes) benefit client community platforms. 
+
+End users (corp/clients/robo-advisors) provision and open an account using the splash page UI. The billfold may host up to six additional users. Themes and stylesheets may be customized. Schematic templates may be upgraded according to deployment class and can be downloaded and installed in the billfold. Personal Business Machines (PBM) are nanocontrollers that may be embedded in the schematic to accelerate the CLI's Business Particle performance. There are seven slots that business particles are spawned to make applications that may be embedded. 
+
+
+Operators may sublicense contractors (dealers) to showcase and exhibit product lines and services to qualified and accredited clients. Dealers may co-brand models with custom data plans and accessories; allowing near real time streaming data for users.
 The billfolds are packaged using a seven core billfold processing unit, two (2) render GPU engines, automated CD/CI, node registry and default UI and are powered by an extensible virtual operating system. They allow personal and business transactions using Personal Business Machines applications and hosts personalization of the billfold's U/I. When used for day trading, they provide customization of charts, reports and day trading strategies.
 
 # Billfold UI and Schematics
