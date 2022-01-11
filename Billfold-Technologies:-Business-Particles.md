@@ -11,7 +11,7 @@ Particles are documented as entities or authors, they can be created, registered
 
 Servelets and Architecture Maintenance 
 
-### Battery Component (Divisory Class 01) 
+### Battery Component (Deployment Class 01) 
 
 Service & Productivity Based Systems 
 
@@ -21,26 +21,26 @@ Service & Productivity Based Systems
 
 * Schedule Fees 
 
-### Reserve Component (Divisory Class 02) 
+### Reserve Component (Deployment Class 02) 
 
 Technical & Support Based Systems 
 
-### Attribute Component (Divisory Class 03) 
+### Attribute Component (Deployment Class 03) 
 
 Accountability & Information Based Systems 
 
-### Negotiate Component (Divisory Class 04) 
+### Negotiate Component (Deployment Class 04) 
 
 Participation & Qualification Based Systems 
 
-### Divisory Component (Divisory Class 05) 
+### Division Component (Deployment Class 05) 
 
 Labeling, Dimensional & Branding Based Systems 
 
-### Organization Component (Divisory Class 06) 
+### Organization Component (Deployment Class 06) 
 
 Exhibitor & Platform Campaign Based Systems 
 
-### Nomenclature Component (Divisory Class 07) 
+### Nomenclature Component (Deployment Class 07) 
 
 System Administration & Pantheon Based Systems 
