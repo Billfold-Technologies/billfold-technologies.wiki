@@ -2,7 +2,7 @@
 Billfold Technologies builds its programs using Personal Business Machines (PBM) nanoprocessors within the Nucleus CLI. It parses Business Particles documents (PBM compatible schematics, electroplates, libraries, plugins, api's, trade engines and stylesheets) and settings to render executables within an electroplate or clustered within the Beamology Shell.
 
 ## Registering New Particles
-Particles are documented as entities or authors, they can be created, registered within the Shell using PBM commands.
+Particles are documented as entities or authors, they can be created, registered within the [Shell](https://github.com/Billfold-Technologies) using PBM commands.
 
 ## Adding Dossier Documents
 Dossiers are compiled using two or more schematics (installed preparations) and conform to a seven-tier deployment class form factor. 
