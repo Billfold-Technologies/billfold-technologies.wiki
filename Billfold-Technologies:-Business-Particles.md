@@ -7,7 +7,7 @@ Particles are documented as entities or authors, they can be created, registered
 
 ## Adding Dossier Documents
 
- Divisory Guidelines (Preparation Deployment Classes): 
+ Dossier Catalogue (Preparation Deployment Classes): 
 
 Servelets and Architecture Maintenance 
 
