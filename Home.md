@@ -15,6 +15,8 @@ End users (corp/clients/robo-advisors) provision and open an account using the s
 # Beamplan-Store
 The Beamplan Store is an electroplate based smart contract preparation application used to power personal business machines for small cap practice. Beamplans are used to create Business Particles powered PBM algorithms which are used in Daytrade Script. Beamology provisions beamplan preparations and dossiers using Billfold Technologies.
 
+Beamplans are interchangable, multifunctional day trade 'strategies' of themed fundamental trading algorithms, PBM nucleus files and their daemon subroutine particles. They consist of two or more preparations and or dossiers. The themed algorithms (or semesters) are 'plucked' from Coalescence and installed in the billfold as a billet. 
+
 
 Operators may sublicense contractors (dealers) to showcase and exhibit product lines and services to qualified and accredited clients. Dealers may co-brand models with custom data plans and accessories; allowing near real time streaming data for users.
 The billfolds are packaged using a seven core billfold processing unit, two (2) render GPU engines, automated CD/CI, node registry and default UI and are powered by an extensible virtual operating system. They allow personal and business transactions using Personal Business Machines applications and hosts personalization of the billfold's U/I. When used for day trading, they provide customization of charts, reports and day trading strategies.
