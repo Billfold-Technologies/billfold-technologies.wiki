@@ -1,5 +1,7 @@
 # Billfold Technologies: Nucleus Class Particles
 
+See: [Nodes and Prompts](https://github.com/Billfold-Technologies/Billfold-Technologies/wiki#nodes-and-prompts)
+
 ## snippets
 The `snippet` class is used for single page documents, generally for widgets and linking.
 ## electroplates
