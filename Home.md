@@ -52,7 +52,7 @@ The billfolds are packaged using a seven core billfold processing unit, two (2) 
 * Automation is the optimal workflow of the contract (CI/CD), its maintenance and closure of contract terms. (note: Beamplan is the default CI/CD component with  Preparation Scienes and Numbermaiden as native maintainers.) Automation is built into the cost of the contract. 
 * Lumeints have a multirole of serving as a prompt for the lume_int function, the smallest unit of measure of a billfold and also represents the default digital currency token.
 # Nodes and Prompts
-* Nodes are package managers for installing and uninstalling billfold virtual machines and digital packages (snippets, extensions, libraries, plugins, apps, trade engines and stylesheets). lume_int is a native node.
+* Nodes are themed package managers for installing and uninstalling billfold virtual machines and digital packages (snippets, extensions, libraries, plugins, apps, trade engines and stylesheets). lume_int is a native node.
 * Prompts are used to parse node directories for billfold executables. The default prompt is the Beamology 'Nucleus CLI'.
 # Dossiers and Accreditation
 * Dossiers are large serial volumes of smart contracts and or executables to be used in an in-house dossier exchange (note: Dossier House is the default) or open market. 
