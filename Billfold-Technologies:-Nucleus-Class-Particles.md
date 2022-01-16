@@ -4,6 +4,18 @@ See: [Nodes and Prompts](https://github.com/Billfold-Technologies/Billfold-Techn
 #### Synopsis: This article about the topic of _Nodes and Prompts_; is categorized as a developer setting of the Billfold Technologies operating system.
 
 ***
+| Command | Description |
+| --- | --- |
+|  Build file name: | 'bft-filename.schematic' |
+|  Repository: | [schematic-lab](https://github.com/Billfold-Technologies/schematic-lab/) |
+|  Access token: | OAuth |
+|  Nucleus class: | schematic.lab |
+
+The nucleus class establishes and sets the CLI. The motherboard hosts seven class series and their business particles. The classes naming convention follows the build filename. A directory of classes may be found here:
+| Nucleus Class | Description
+| --- | --- |
+|- [snippet.lab](https://github.com/Billfold-Technologies/snippet-lab) | The repository for Billfold Technology UI content and design.
+|     |
 
 ## snippets
 The `snippet` class is used for single page documents, generally for widgets and linking.
