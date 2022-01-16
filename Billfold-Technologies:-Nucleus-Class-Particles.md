@@ -3,6 +3,8 @@
 See: [Nodes and Prompts](https://github.com/Billfold-Technologies/Billfold-Technologies/wiki#nodes-and-prompts)
 Synopsis: This article about the topic of _Nodes and Prompts_; is categorized as a developer setting of the Billfold Technologies operating system.
 
+***
+
 ## snippets
 The `snippet` class is used for single page documents, generally for widgets and linking.
 ## electroplates
