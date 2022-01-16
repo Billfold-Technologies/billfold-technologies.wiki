@@ -1,9 +1,16 @@
-Billfold Technologies: Nucleus Class Particles
+# Billfold Technologies: Nucleus Class Particles
 
 ## snippets
+The `snippet` class is used for single page documents, generally for widgets and linking.
 ## electroplates
+The `electroplate` class is used to embed other classes into one document.
 ## libraries
+The `library` class volumetrically enhances parsing and high functions. They also can create other classes.
 ## plugins
+The `plugin` class supports hosted content and functions.
 ## api's
+The `api` class grants CLI access and permissions.
 ## trade engines
+The `tradeengine` class authenticates FINRA and other exchange data for trading.
 ## stylesheets
+The `stylesheet` class is designated for customizing UI environments.
