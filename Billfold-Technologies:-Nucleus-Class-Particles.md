@@ -10,13 +10,14 @@ See: [Nodes and Prompts](https://github.com/Billfold-Technologies/Billfold-Techn
 |  Nucleus Platform: | developer.settings |
 
 The nucleus class establishes and sets the CLI. The motherboard hosts seven class series and their business particles. The classes naming convention follows the build filename. A directory of classes may be found here:
+
+## snippets
+The `snippet` class is used for single page documents, generally for widgets and linking.
 | Nucleus Class | Description
 | --- | --- |
 |- [snippet.lab](https://github.com/Billfold-Technologies/snippet-lab) | The repository for Billfold Technology UI content and design.
 |     |
 
-## snippets
-The `snippet` class is used for single page documents, generally for widgets and linking.
 ## electroplates
 The `electroplate` class is used to embed other classes into one document.
 ## libraries
