@@ -26,6 +26,10 @@ The `electroplate` class is used to embed other classes into one document.
 |     |
 ## libraries
 The `library` class volumetrically enhances parsing and high functions. They also can create other classes.
+| Particle Data | Description
+| --- | --- |
+|- [library.lab](https://github.com/Billfold-Technologies/library-lab) | The repository for Billfold Technology library documents.
+|     |
 ## plugins
 The `plugin` class supports hosted content and functions.
 ## api's
