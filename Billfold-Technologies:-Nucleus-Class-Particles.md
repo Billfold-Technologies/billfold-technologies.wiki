@@ -12,7 +12,7 @@ See: [Nodes and Prompts](https://github.com/Billfold-Technologies/Billfold-Techn
 The nucleus class establishes and sets the CLI. The motherboard hosts seven class series and their business particles. The classes naming convention follows the build filename. A directory of classes may be found here:
 
 ## snippets
-The `snippet` class is used for single page documents, generally for widgets and linking.
+The `snippet` class is used for single page documents or used with another class, generally for widgets and linking.
 | Particle Data | Description
 | --- | --- |
 |- [snippet.lab](https://github.com/Billfold-Technologies/snippet-lab) | The repository for Billfold Technology user generated content.
