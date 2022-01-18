@@ -15,7 +15,7 @@ The nucleus class establishes and sets the CLI. The motherboard hosts seven clas
 The `snippet` class is used for single page documents, generally for widgets and linking.
 | Particle Data | Description
 | --- | --- |
-|- [snippet.lab](https://github.com/Billfold-Technologies/snippet-lab) | The repository for Billfold Technology UI content and design.
+|- [snippet.lab](https://github.com/Billfold-Technologies/snippet-lab) | The repository for Billfold Technology user generated content.
 |     |
 
 ## electroplates
