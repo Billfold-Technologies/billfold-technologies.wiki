@@ -19,7 +19,7 @@ The `snippet` class is used for single page documents or used with another class
 |     |
 
 ## electroplates
-The `electroplate` class is used to embed other classes into one document.
+The `electroplate` class is used to embed other classes into one document. It is required to produce 'schematic' class nucleus particles.
 | Particle Data | Description
 | --- | --- |
 |- [electroplate.lab](https://github.com/Billfold-Technologies/electroplate-lab) | The repository for Billfold Technology electroplated smart contract virtual chipset.
