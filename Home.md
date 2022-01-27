@@ -1,5 +1,6 @@
 # Welcome to the Billfold-Technologies Electronic Manual.
-_**Personal Business Machines (Version: v2)**_
+_**Personal Business Machines (version: v2)**_
+_**Business Particles (version: v2)**
 
 ![Billfold Technologies Logo](https://avatars.githubusercontent.com/u/96717203?s=96&v=4)
 ***
