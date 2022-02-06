@@ -3,78 +3,78 @@ Billfold Technologies:  Day Trade Exchange Index
 
 ***
 
-acceleratorsciences/Billfold Technologies_cmd
-agaseous/Billfold Technologies_cmd
-algebratrade/Billfold Technologies_cmd
-ambiencesuites/Billfold Technologies_cmd
-AMYCLIENTELE/Billfold Technologies_cmd
-ARCHCITIES/Billfold Technologies_cmd
-bandwidthanonymous/Billfold Technologies_cmd
-bandwidthshare/Billfold Technologies_cmd
-bandwidthunderground/Billfold Technologies_cmd
-bankoffintech/Billfold Technologies_cmd
-BEAMOLOGY/Billfold Technologies_cmd
-BEAMPLAN/Billfold Technologies_cmd
-billfoldtechnologies/Billfold Technologies_cmd
-birthgeneration/Billfold Technologies_cmd
-boursesport/Billfold Technologies_cmd
-breakpeace/Billfold Technologies_cmd
-businessparticles/Billfold Technologies_cmd
-cloudburstingstock/Billfold Technologies_cmd
-conductsystems/Billfold Technologies_cmd
-dateabank/Billfold Technologies_cmd
-daytradecereal/Billfold Technologies_cmd
-daytradeexchange/Billfold Technologies_cmd
-daytradescipt/Billfold Technologies_cmd
-dealroomstudio/Billfold Technologies_cmd
-demonstock/Billfold Technologies_cmd
-developertraderoom/Billfold Technologies_cmd
-dossierhouse/Billfold Technologies_cmd
-DREIGN/Billfold Technologies_cmd
-ENCORPORAE-ENCORPORATII/Billfold Technologies_cmd
-eusedat/Billfold Technologies_cmd
-HABATCHII/Billfold Technologies_cmd
-liabilityshare/Billfold Technologies_cmd
-logopair/Billfold Technologies_cmd
-longora/Billfold Technologies_cmd
-Billfold Technologies/Billfold Technologies_cmd
-MUHHA/Billfold Technologies_cmd
-nightlyceo/Billfold Technologies_cmd
-notchtrade/Billfold Technologies_cmd
-numbermaiden/Billfold Technologies_cmd
-occultdent/Billfold Technologies_cmd
-onboardfintech/Billfold Technologies_cmd
-orderfiche/Billfold Technologies_cmd
-PAGNEMAGNE/Billfold Technologies_cmd
-PENTELEBETS/Billfold Technologies_cmd
-personalbusinessmachines/Billfold Technologies_cmd
-PHOELIOS/Billfold Technologies_cmd
-phorsis/Billfold Technologies_cmd
-preparationpatents/Billfold Technologies_cmd
-preparationsciences/Billfold Technologies_cmd
-puttron/Billfold Technologies_cmd
-revenuedrop/Billfold Technologies_cmd
-rowsandticker/Billfold Technologies_cmd
-SADEIC.ORG/Billfold Technologies_cmd
-SEMICOMS/Billfold Technologies_cmd
-semicomsuites/Billfold Technologies_cmd
-seminarinvestments/Billfold Technologies_cmd
-semitele/Billfold Technologies_cmd
-signalstudy/Billfold Technologies_cmd
-smallcappractice/Billfold Technologies_cmd
-snippetsanddevs/Billfold Technologies_cmd
-snippetuniversity/Billfold Technologies_cmd
-STACYBR/Billfold Technologies_cmd
-stacystaples/Billfold Technologies_cmd
-STAPLESIUM/Billfold Technologies_cmd
-STAPLESWARE/Billfold Technologies_cmd
-starefintech/Billfold Technologies_cmd
-SUPERWIKIA/Billfold Technologies_cmd
-SUPERWIKIA.ORG/Billfold Technologies_cmd
-syntrifuge/Billfold Technologies_cmd
-tickerbatch/Billfold Technologies_cmd
-trophychip/Billfold Technologies_cmd
-TWEEPCRAFT/Billfold Technologies_cmd
+1. `acceleratorsciences/Billfold Technologies_cmd`
+1. `agaseous/Billfold Technologies_cmd`
+1. `algebratrade/Billfold Technologies_cmd`
+1. `ambiencesuites/Billfold Technologies_cmd`
+1. `AMYCLIENTELE/Billfold Technologies_cmd`
+1. `ARCHCITIES/Billfold Technologies_cmd`
+1. `bandwidthanonymous/Billfold Technologies_cmd`
+1. `bandwidthshare/Billfold Technologies_cmd`
+1. `bandwidthunderground/Billfold Technologies_cmd`
+1. `bankoffintech/Billfold Technologies_cmd`
+1. `BEAMOLOGY/Billfold Technologies_cmd`
+1. `BEAMPLAN/Billfold Technologies_cmd`
+1. `billfoldtechnologies/Billfold Technologies_cmd`
+1. `birthgeneration/Billfold Technologies_cmd`
+1. `boursesport/Billfold Technologies_cmd`
+1. `breakpeace/Billfold Technologies_cmd`
+1. `businessparticles/Billfold Technologies_cmd`
+1. `cloudburstingstock/Billfold Technologies_cmd`
+1. `conductsystems/Billfold Technologies_cmd`
+1. `dateabank/Billfold Technologies_cmd`
+1. `daytradecereal/Billfold Technologies_cmd`
+1. `daytradeexchange/Billfold Technologies_cmd`
+1. `daytradescipt/Billfold Technologies_cmd`
+1. `dealroomstudio/Billfold Technologies_cmd`
+1. `demonstock/Billfold Technologies_cmd`
+1. `developertraderoom/Billfold Technologies_cmd`
+1. `dossierhouse/Billfold Technologies_cmd`
+1. `DREIGN/Billfold Technologies_cmd`
+1. `ENCORPORAE-ENCORPORATII/Billfold Technologies_cmd`
+1. `eusedat/Billfold Technologies_cmd`
+1. `HABATCHII/Billfold Technologies_cmd`
+1. `liabilityshare/Billfold Technologies_cmd`
+1. `logopair/Billfold Technologies_cmd`
+1. `longora/Billfold Technologies_cmd`
+1. `Billfold Technologies/Billfold Technologies_cmd`
+1. `MUHHA/Billfold Technologies_cmd`
+1. `nightlyceo/Billfold Technologies_cmd`
+1. `notchtrade/Billfold Technologies_cmd`
+1. `numbermaiden/Billfold Technologies_cmd`
+1. `occultdent/Billfold Technologies_cmd`
+1. `onboardfintech/Billfold Technologies_cmd`
+1. `orderfiche/Billfold Technologies_cmd`
+1. `PAGNEMAGNE/Billfold Technologies_cmd`
+1. `PENTELEBETS/Billfold Technologies_cmd`
+1. `personalbusinessmachines/Billfold Technologies_cmd`
+1. `PHOELIOS/Billfold Technologies_cmd`
+1. `phorsis/Billfold Technologies_cmd`
+1. `preparationpatents/Billfold Technologies_cmd`
+1. `preparationsciences/Billfold Technologies_cmd`
+1. `puttron/Billfold Technologies_cmd`
+1. `revenuedrop/Billfold Technologies_cmd`
+1. `rowsandticker/Billfold Technologies_cmd`
+1. `SADEIC.ORG/Billfold Technologies_cmd`
+1. `SEMICOMS/Billfold Technologies_cmd`
+1. `semicomsuites/Billfold Technologies_cmd`
+1. `seminarinvestments/Billfold Technologies_cmd`
+1. `semitele/Billfold Technologies_cmd`
+1. `signalstudy/Billfold Technologies_cmd`
+1. `smallcappractice/Billfold Technologies_cmd`
+1. `snippetsanddevs/Billfold Technologies_cmd`
+1. `snippetuniversity/Billfold Technologies_cmd`
+1. `STACYBR/Billfold Technologies_cmd`
+1. `stacystaples/Billfold Technologies_cmd`
+1. `STAPLESIUM/Billfold Technologies_cmd`
+1. `STAPLESWARE/Billfold Technologies_cmd`
+1. `starefintech/Billfold Technologies_cmd`
+1. `SUPERWIKIA/Billfold Technologies_cmd`
+1. `SUPERWIKIA.ORG/Billfold Technologies_cmd`
+1. `syntrifuge/Billfold Technologies_cmd`
+1. `tickerbatch/Billfold Technologies_cmd`
+1. `trophychip/Billfold Technologies_cmd`
+1. `TWEEPCRAFT/Billfold Technologies_cmd`
 
 
 
